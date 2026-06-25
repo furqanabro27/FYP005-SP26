@@ -1,0 +1,64 @@
+body{
+font-family Arial;
+background#f4f7fb;
+margin0;
+text-aligncenter;
+}
+
+header{
+background#2c7be5;
+colorwhite;
+padding25px;
+}
+
+.upload-container{
+backgroundwhite;
+width420px;
+margin40px auto;
+padding30px;
+border-radius10px;
+box-shadow0 5px 15px rgba(0,0,0,0.1);
+}
+
+#preview{
+width200px;
+margin-top20px;
+displaynone;
+}
+
+button{
+margin-top20px;
+padding12px 25px;
+bordernone;
+background#2c7be5;
+colorwhite;
+font-size16px;
+border-radius6px;
+cursorpointer;
+}
+
+.loader{
+displaynone;
+margin20px auto;
+border6px solid #eee;
+border-top6px solid #2c7be5;
+border-radius50%;
+width40px;
+height40px;
+animationspin 1s linear infinite;
+}
+
+@keyframes spin{
+0%{transformrotate(0)}
+100%{transformrotate(360deg)}
+}
+
+.result-card{
+displaynone;
+backgroundwhite;
+width420px;
+margin20px auto;
+padding25px;
+border-radius10px;
+box-shadow0 5px 15px rgba(0,0,0,0.1);
+}

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>DermXpert</title>
+</head>
+
+<body>
+
+<h1>DermXpert Working</h1>
+<p>If you see this, your file is working.</p>
+
+</body>
+</html>
